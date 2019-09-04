@@ -39,3 +39,7 @@ their property and the cfp endpoint call made by the RF:
 | **Miscellenous**
 | proposalTypes    | :heavy_check_mark: | :x:                | :question:             | $cfpEndpoint/conferences/$conferenceId/proposalTypes
 | voteTexts        | :heavy_check_mark: | :x:                | :x:                    | :x:
+
+Below is a flow chart which shows how and where all the RFs are used in Devoxx Application:
+
+<img src="images/devoxx-remote-functions.jpg" alt="RF Flowchart" height="600">
